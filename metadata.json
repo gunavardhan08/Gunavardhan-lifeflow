@@ -1,0 +1,10 @@
+{
+  "name": "LifeFlow - Personal Life Dashboard",
+  "description": "LifeFlow: Your Personal Life Dashboard. Organize • Track • Grow with habit optimization, voice AI conversations, bike logs, health metrics, and smart planning.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
